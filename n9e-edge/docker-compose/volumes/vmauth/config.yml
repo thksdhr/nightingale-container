@@ -1,5 +1,5 @@
 users:
-- username: admin
-  password: "abc123456"
+- username: taozig
+  password: "abcd1234"
   url_prefix:
   - "http://victoriametrics:8428/"
